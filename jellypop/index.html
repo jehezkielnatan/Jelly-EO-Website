@@ -145,403 +145,287 @@
 </head>
 <body>
 
-    <header>
-        <a href="/jellypop/" aria-label="Jellypop Photobooth – beranda">
-            <img src="img/logo-jellypop-header.webp" alt="Jellypop Photobooth" class="header-logo-img" width="122" height="40">
-        </a>
+    <header class="top">
+        <a href="/jellypop/" aria-label="Jellypop Photobooth – beranda"><img class="logo" src="img/logo-jellypop-header.webp" alt="Jellypop Photobooth" width="98" height="32"></a>
         <nav aria-label="Navigasi utama">
-            <ul class="roboto-bold">
-                <li><a href="#paket">Harga</a></li>
-                <li><a href="#acara">Acara</a></li>
-                <li><a href="#layanan">Layanan</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="#kontak">Kontak</a></li>
-                <li class="lang-switch"><a href="/jellypop/" aria-current="true" lang="id">ID</a>|<a href="/jellypop/en/" hreflang="en" lang="en">EN</a></li>
-            </ul>
+            <div class="links"><a href="#harga">Harga</a><a href="#cara">Cara Pesan</a><a href="#faq">FAQ</a></div>
+            <div class="lang"><a href="/jellypop/" aria-current="true" lang="id">ID</a><a href="/jellypop/en/" hreflang="en" lang="en">EN</a></div>
         </nav>
     </header>
 
     <main>
 
-    <!-- ===== HERO ===== -->
-    <section class="hero" id="about">
-        <div class="hero-slider" aria-hidden="true">
-            <div class="slide slide-1 active"></div>
-            <div class="slide slide-2 lazy"></div>
-            <div class="slide slide-3 lazy"></div>
-            <div class="slide slide-4 lazy"></div>
+    <section class="hero">
+        <div class="slides" aria-hidden="true">
+            <div class="slide s1 on"></div>
+            <div class="slide s2 lazy"></div>
+            <div class="slide s3 lazy"></div>
+            <div class="slide s4 lazy"></div>
         </div>
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <h1 class="impact-title">
-                <span class="hero-eyebrow">Sewa Photobooth Jakarta &amp; Jabodetabek</span>
-                <span class="hero-big">Your Friendly<br>Photobooth</span>
+        <div class="hero-in">
+            <h1>
+                <span class="kicker">Sewa photobooth Jakarta &amp; Jabodetabek</span>
+                <span class="big">Your Friendly<br>Photobooth</span>
             </h1>
-            <p>Jellypop adalah layanan sewa photobooth dengan <strong><i lang="en">unlimited print</i></strong> untuk pernikahan, ulang tahun, dan acara perusahaan. Tamu bebas berfoto berkali-kali, hasilnya langsung tercetak, dan versi digitalnya bisa diambil lewat <i lang="en">QR code</i>. Karena momen terbaik layak lebih dari sekadar tersimpan di galeri ponsel — #MemoryMakers.</p>
-            <div class="hero-ctas">
-                <a href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20mau%20tanya%20ketersediaan%20photobooth.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0AJenis%20acara%3A%20" class="hero-btn solid roboto-bold" target="_blank" rel="noopener" data-package="hero">Cek Tanggal via WhatsApp</a>
-                <a href="#paket" class="hero-btn roboto-bold">Lihat Harga</a>
+            <p>Foto sepuasnya, langsung tercetak, versi digitalnya tinggal scan.</p>
+            <div class="ctas">
+                <a class="btn btn-wa" href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20mau%20tanya%20ketersediaan%20photobooth.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0AJenis%20acara%3A%20" target="_blank" rel="noopener" data-package="hero"><img src="img/icon-whatsapp.webp" alt="" width="22" height="22">Cek tanggal</a>
+                <a class="btn btn-ghost" href="#harga">Lihat harga</a>
             </div>
         </div>
     </section>
 
-    <!-- ===== RINGKASAN ===== -->
-    <section class="quick-facts" aria-label="Ringkasan layanan Jellypop">
-        <dl class="facts-grid">
-            <div class="fact"><dt>Harga mulai</dt><dd>Rp2,2 juta / 2 jam</dd></div>
-            <div class="fact"><dt>Jenis cetak</dt><dd>Normal · Holographic · Magnetic</dd></div>
-            <div class="fact"><dt>Versi digital</dt><dd>GIF + <i lang="en">QR code</i> + drive</dd></div>
-            <div class="fact"><dt>Area</dt><dd>Jakarta &amp; Jabodetabek</dd></div>
-        </dl>
-    </section>
-
-    <!-- ===== BOOTH ===== -->
-    <section class="photobooth-showcase" aria-labelledby="booth-title">
-        <h2 class="impact-title section-title" id="booth-title">Kenalan dengan Booth Jellypop</h2>
-        <p class="showcase-intro"><i lang="en">Booth</i> kami bergaya retro dengan aksen merah khas Jellypop. Kamera, layar sentuh, dan printer menyatu dalam satu unit yang rapi di lokasi mana pun — dari <i lang="en">ballroom</i> hotel sampai taman pernikahan.</p>
-        <div class="slider-wrapper">
-            <button class="slider-btn prev-btn" aria-label="Foto booth sebelumnya">&#10094;</button>
-            <div class="booth-track">
-                <div class="booth-slide">
-                    <img src="img/booth-jellypop-tampak-depan.webp" alt="Booth photobooth Jellypop warna putih-merah tampak depan dengan layar sentuh" width="562" height="1000" loading="lazy" decoding="async">
-                </div>
-                <div class="booth-slide">
-                    <img src="img/booth-jellypop-tampak-samping.webp" alt="Booth photobooth Jellypop desain retro tampak samping dengan slot printer" width="562" height="1000" loading="lazy" decoding="async">
-                </div>
-            </div>
-            <button class="slider-btn next-btn" aria-label="Foto booth berikutnya">&#10095;</button>
-        </div>
-        <div class="slider-dots">
-            <button class="dot active" data-index="0" aria-label="Foto booth 1"></button>
-            <button class="dot" data-index="1" aria-label="Foto booth 2"></button>
-        </div>
-    </section>
-
-    <!-- ===== PAKET & HARGA ===== -->
-    <section id="paket" class="packages-section" aria-labelledby="paket-title">
-        <h2 class="impact-title section-title text-center" id="paket-title">Harga Sewa Photobooth 2026</h2>
-        <p class="text-center subtitle-text">Di semua paket, tamu bebas berfoto sepuasnya selama durasi acara. Tinggal pilih jenis cetakan dan durasinya.</p>
-
-        <div class="packages-grid">
-
-            <!-- POP -->
-            <article class="package-card">
-                <img src="img/paket-pop-unlimited-print.webp" alt="Hasil cetak photo strip paket POP Jellypop" class="package-img" width="800" height="600" loading="lazy" decoding="async">
-                <h3 class="impact-title">POP</h3>
-                <div class="package-subtitle roboto-bold">Cetak Normal Tanpa Batas</div>
-                <ul class="pricing-list roboto-bold">
-                    <li class="pricing-item">
-                        <div class="item-duration">2 JAM<div class="duration-subtitle">1 <i lang="en">custom frame</i></div></div>
-                        <div class="item-price"><del class="price-original">Rp 2.500.000</del><span>Rp 2.200.000</span></div>
-                    </li>
-                    <li class="pricing-item">
-                        <div class="item-duration">3 JAM<div class="duration-subtitle">1 <i lang="en">custom frame</i></div></div>
-                        <div class="item-price"><del class="price-original">Rp 2.800.000</del><span>Rp 2.500.000</span></div>
-                    </li>
-                    <li class="pricing-item">
-                        <div class="item-duration">4 JAM<div class="duration-subtitle">3 <i lang="en">custom frame</i></div></div>
-                        <div class="item-price"><del class="price-original">Rp 3.400.000</del><span>Rp 3.000.000</span></div>
-                    </li>
-                    <li class="pricing-item">
-                        <div class="item-duration">SEHARIAN (8 JAM)<div class="duration-subtitle">3 <i lang="en">custom frame</i> · 1 set lampu foto</div></div>
-                        <div class="item-price"><del class="price-original">Rp 5.900.000</del><span>Rp 5.600.000</span></div>
-                    </li>
-                </ul>
-                <div class="includes">
-                    <strong>Setiap sesi:</strong> cetakan normal tanpa batas.<br>
-                    <strong>Termasuk:</strong> GIF + <i lang="en">QR code</i>, kru yang ramah, <i lang="en">softcopy</i> lewat tautan drive.
-                    <div class="extra-hour"><strong>Tambah jam aktif:</strong> Rp800.000 / jam</div>
-                </div>
-                <a href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20tertarik%20paket%20POP.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0ADurasi%3A%20" class="package-btn roboto-bold" target="_blank" rel="noopener" data-package="POP">Pesan Paket POP</a>
-            </article>
-
-            <!-- HOLOGRAPHIC -->
-            <article class="package-card featured-card">
-                <div class="badge roboto-bold">PILIHAN PREMIUM</div>
-                <img src="img/paket-holographic-print.webp" alt="Kartu foto holographic Jellypop dari photobooth pernikahan" class="package-img" width="800" height="600" loading="lazy" decoding="async">
-                <h3 class="impact-title">Holographic</h3>
-                <div class="package-subtitle roboto-bold">Holo + Cetak Normal · Sesi Tanpa Batas</div>
-                <ul class="pricing-list roboto-bold">
-                    <li class="pricing-item">
-                        <div class="item-duration">2 JAM<div class="duration-subtitle">1 <i lang="en">custom frame</i></div></div>
-                        <div class="item-price"><del class="price-original">Rp 5.500.000</del><span>Rp 3.900.000</span></div>
-                    </li>
-                    <li class="pricing-item">
-                        <div class="item-duration">3 JAM<div class="duration-subtitle">3 <i lang="en">custom frame</i></div></div>
-                        <div class="item-price"><del class="price-original">Rp 6.600.000</del><span>Rp 4.700.000</span></div>
-                    </li>
-                    <li class="pricing-item">
-                        <div class="item-duration">4 JAM<div class="duration-subtitle">3 <i lang="en">custom frame</i></div></div>
-                        <div class="item-price"><del class="price-original">Rp 7.650.000</del><span>Rp 5.500.000</span></div>
-                    </li>
-                </ul>
-                <div class="includes">
-                    <strong>Setiap sesi:</strong> 1 cetakan holographic / <i lang="en">lenticular</i> + 1 cetakan normal. Jumlah sesi tidak dibatasi.<br>
-                    <strong>Termasuk:</strong> 1 set lampu foto, GIF + <i lang="en">QR code</i>, kru yang ramah, <i lang="en">softcopy</i> lewat tautan drive.
-                    <div class="extra-hour"><strong>Tambah jam aktif:</strong> Rp1.900.000 / jam</div>
-                </div>
-                <a href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20tertarik%20paket%20HOLOGRAPHIC.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0ADurasi%3A%20" class="package-btn roboto-bold" target="_blank" rel="noopener" data-package="HOLOGRAPHIC">Pesan Paket Holographic</a>
-            </article>
-
-            <!-- MAGNETIC -->
-            <article class="package-card">
-                <img src="img/paket-magnetic-print.webp" alt="Cetakan foto magnetic Jellypop menempel di pintu kulkas" class="package-img" width="800" height="600" loading="lazy" decoding="async">
-                <h3 class="impact-title">Magnetic</h3>
-                <div class="package-subtitle roboto-bold">Magnetic + Cetak Normal Tanpa Batas</div>
-                <ul class="pricing-list roboto-bold">
-                    <li class="pricing-item">
-                        <div class="item-duration">2 JAM<div class="duration-subtitle">1 <i lang="en">custom frame</i></div></div>
-                        <div class="item-price"><del class="price-original">Rp 3.700.000</del><span>Rp 3.100.000</span></div>
-                    </li>
-                    <li class="pricing-item">
-                        <div class="item-duration">3 JAM<div class="duration-subtitle">3 <i lang="en">custom frame</i></div></div>
-                        <div class="item-price"><del class="price-original">Rp 4.400.000</del><span>Rp 3.500.000</span></div>
-                    </li>
-                    <li class="pricing-item">
-                        <div class="item-duration">4 JAM<div class="duration-subtitle">3 <i lang="en">custom frame</i></div></div>
-                        <div class="item-price"><del class="price-original">Rp 5.000.000</del><span>Rp 4.000.000</span></div>
-                    </li>
-                </ul>
-                <div class="includes">
-                    <strong>Setiap sesi:</strong> 1 <i lang="en">magnetic strip</i> ukuran 2R + cetakan normal tanpa batas.<br>
-                    <strong>Termasuk:</strong> 1 set lampu foto, GIF + <i lang="en">QR code</i>, kru yang ramah, <i lang="en">softcopy</i> lewat tautan drive.
-                    <div class="extra-hour"><strong>Tambah jam aktif:</strong> Rp1.500.000 / jam</div>
-                </div>
-                <a href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20tertarik%20paket%20MAGNETIC.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0ADurasi%3A%20" class="package-btn roboto-bold" target="_blank" rel="noopener" data-package="MAGNETIC">Pesan Paket Magnetic</a>
-            </article>
-
-        </div>
-
-        <div class="addons">
-            <h3 class="impact-title">Tambahan</h3>
-            <table>
-                <tbody>
-                    <tr><td>Waktu siaga (<i lang="en">booth</i> terpasang, belum beroperasi)</td><td>Rp150.000 / jam</td></tr>
-                    <tr><td>1 set lampu foto (untuk paket POP 2–4 jam)</td><td>Rp300.000</td></tr>
-                    <tr><td>Tambahan 1 <i lang="en">custom frame</i></td><td>Rp100.000</td></tr>
-                    <tr><td>Latar kain polos (hitam / putih)</td><td>Rp150.000</td></tr>
-                </tbody>
-            </table>
-            <p class="price-note">Harga berlaku tahun 2026. Ketersediaan tanggal dikonfirmasi lewat WhatsApp.</p>
-        </div>
-    </section>
-
-    <!-- ===== JENIS ACARA ===== -->
-    <section id="acara" class="events-section" aria-labelledby="acara-title">
-        <h2 class="impact-title section-title text-center" id="acara-title">Photobooth untuk Setiap Acara</h2>
-        <p class="text-center subtitle-text">Dari akad nikah sampai malam penghargaan kantor — satu <i lang="en">booth</i>, banyak cara bikin momen ikut "pop".</p>
-        <div class="events-grid">
-            <div class="event-card">
-                <h3>Pernikahan</h3>
-                <p>Suvenir yang benar-benar dibawa pulang tamu. <i lang="en">Frame</i> bisa memakai nama, tanggal, dan tema pernikahan — atau naik kelas ke kartu holographic yang lebih eksklusif.</p>
-            </div>
-            <div class="event-card">
-                <h3>Lamaran &amp; Tunangan</h3>
-                <p>Paket 2 jam pas untuk acara keluarga yang intim. Setiap keluarga pulang membawa foto bersama yang langsung tercetak.</p>
-            </div>
-            <div class="event-card">
-                <h3>Ulang Tahun &amp; Sweet 17</h3>
-                <p>Cetak foto tanpa batas plus GIF yang siap dibagikan ke Instagram dan TikTok. Pilih cetakan magnetic supaya fotonya menempel di kulkas, bukan cuma di galeri.</p>
-            </div>
-            <div class="event-card">
-                <h3>Acara Perusahaan</h3>
-                <p>Dipercaya Adira Finance, DOKU, Arthindo Group, dan Mutual Major. <i lang="en">Frame</i> mengikuti identitas visual perusahaan, kru kami yang mengurus operasionalnya.</p>
-            </div>
-            <div class="event-card">
-                <h3>Aktivasi Brand &amp; Acara Mal</h3>
-                <p>Sudah teruji di acara komunitas berskala besar. Semua foto dan GIF terkumpul rapi di drive untuk kebutuhan konten brand.</p>
-            </div>
-            <div class="event-card">
-                <h3>Sekolah &amp; Kampus</h3>
-                <p>Prom, wisuda, pentas seni, hingga hari terbuka sekolah. Paket seharian 8 jam cocok untuk acara yang berlangsung dari pagi sampai sore.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== KENAPA JELLYPOP ===== -->
-    <section id="layanan" class="services-section" aria-labelledby="layanan-title">
-        <div class="services-split-wrapper">
-            <div class="services-left-sticky">
-                <h2 class="impact-title" id="layanan-title">Kenapa Jellypop?</h2>
-                <p>Kami datang bukan cuma membawa kamera. Jellypop adalah pengalaman photobooth yang lengkap — pemasangan, kru, desain, sampai file digitalnya — supaya kamu tinggal menikmati acara.</p>
-            </div>
-            <div class="stack-container">
-                <div class="stack-card">
-                    <h3 class="roboto-bold">Semua Sudah Termasuk</h3>
-                    <p>Kamera profesional, lampu foto, dan latar yang estetis — semuanya kami bawa dan pasang.</p>
-                </div>
-                <div class="stack-card">
-                    <h3 class="roboto-bold">Sistem Otomatis &amp; Kru Ramah</h3>
-                    <p>Sistem <i lang="en">booth</i> yang mudah dipakai siapa saja, didampingi kru terlatih yang ramah dan sigap membantu tamu.</p>
-                </div>
-                <div class="stack-card">
-                    <h3 class="roboto-bold">Sesi Tanpa Batas</h3>
-                    <p>Jumlah sesi foto tidak dibatasi (hingga 5 menit per sesi), bebas mengulang foto, dan hasil cetak keluar tanpa menunggu lama.</p>
-                </div>
-                <div class="stack-card">
-                    <h3 class="roboto-bold">Desain Bisa Disesuaikan</h3>
-                    <p><i lang="en">Custom frame</i> sesuai tema dan identitas acara, dengan desain <i lang="en">booth</i> bergaya retro yang ikut menjadi dekorasi.</p>
-                </div>
-                <div class="stack-card">
-                    <h3 class="roboto-bold">Cetak Instan + Versi Digital</h3>
-                    <p>Cetakan fisik langsung jadi, ditambah foto dan GIF digital yang bisa diambil dengan memindai <i lang="en">QR code</i>.</p>
-                </div>
-                <div class="stack-card">
-                    <h3 class="roboto-bold">Properti Foto Seru</h3>
-                    <p>Beragam properti foto unik untuk menambah keseruan dan kreativitas setiap jepretan.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== CARA PESAN ===== -->
-    <section class="steps-section" aria-labelledby="cara-title">
-        <h2 class="impact-title section-title text-center" id="cara-title">Cara Pesan</h2>
-        <p class="text-center subtitle-text">Tiga langkah, semuanya lewat WhatsApp.</p>
-        <ol class="steps">
-            <li>
-                <h3>Chat &amp; cek tanggal</h3>
-                <p>Kirim tanggal acara, lokasi, dan durasi. Kami cek ketersediaan <i lang="en">booth</i> di hari itu.</p>
-            </li>
-            <li>
-                <h3>Pilih paket &amp; desain <i lang="en">frame</i></h3>
-                <p>Pilih POP, Magnetic, atau Holographic. Tim kami membantu mendesain <i lang="en">frame</i> sesuai tema acaramu.</p>
-            </li>
-            <li>
-                <h3>Hari H, tinggal bergaya</h3>
-                <p>Kru datang, memasang, dan menjalankan <i lang="en">booth</i>. Tamu berfoto, mencetak, memindai <i lang="en">QR code</i> — kamu tinggal menikmati acara.</p>
-            </li>
-        </ol>
-    </section>
-
-    <!-- ===== TESTIMONI ===== -->
-    <section class="testimonials" aria-labelledby="testi-title">
-        <h2 class="impact-title" id="testi-title">Kata Mereka</h2>
-        <div class="testi-grid">
-            <figure class="testi-card">
-                <img src="img/testimoni-wedding-syeren-rayhan.webp" alt="Pasangan pengantin Syeren dan Rayhan berpose di photobooth Jellypop" class="testi-img" width="800" height="450" loading="lazy" decoding="async">
-                <figcaption class="testi-content">
-                    <blockquote>Mas broo dan Tim Jellypop, menurut aku kalian bestt parah!!! Jellypop will always be one of my best findingss!!!!! Makasi buat mengiyakan semua revisiku dan menghasilkan photobooth terbaikk!! Keren buangett</blockquote>
-                    <div class="testi-name roboto-bold">Syeren &amp; Rayhan — Pernikahan</div>
-                </figcaption>
-            </figure>
-            <figure class="testi-card">
-                <img src="img/testimoni-wedding-fathun-haikel.webp" alt="Pengantin dan keluarga berfoto di photobooth Jellypop pada resepsi pernikahan" class="testi-img" width="800" height="533" loading="lazy" decoding="async">
-                <figcaption class="testi-content">
-                    <blockquote>Pelayanan super friendly dan tim yang sangat membantu membuat pengalaman kerja sama jadi luar biasa menyenangkan. Terima kasih banyak!</blockquote>
-                    <div class="testi-name roboto-bold">Fathun &amp; Haikel — Pernikahan</div>
-                </figcaption>
-            </figure>
-            <figure class="testi-card">
-                <img src="img/testimoni-corporate-axel-education.webp" alt="Tim Axel Education berpose seru di photobooth Jellypop saat acara kantor" class="testi-img" width="800" height="533" loading="lazy" decoding="async">
-                <figcaption class="testi-content">
-                    <blockquote>Pelayanan yang ramah, pilihan aksesori yang beragam, serta hasil foto yang berkualitas menjadikan JellyPop sebagai rekomendasi vendor photo booth terpercaya di wilayah Jabodetabek.</blockquote>
-                    <div class="testi-name roboto-bold">Allya — Axel Education</div>
-                </figcaption>
-            </figure>
-        </div>
-    </section>
-
-    <!-- ===== KLIEN ===== -->
-    <section class="clients" aria-labelledby="clients-title">
-        <h2 class="impact-title" id="clients-title">Klien Kami</h2>
-        <div class="client-logos">
-            <img src="img/client-mutual-major.webp" alt="Mutual Major" width="301" height="150" loading="lazy">
-            <img src="img/client-the-trans-luxury-hotel.webp" alt="The Trans Luxury Hotel" width="198" height="150" loading="lazy">
-            <img src="img/client-adira-finance.webp" alt="Adira Finance" width="360" height="82" loading="lazy">
-            <img src="img/client-doku.webp" alt="DOKU" width="151" height="150" loading="lazy">
-            <img src="img/client-arthindo-group.webp" alt="Arthindo Group" width="255" height="150" loading="lazy">
-            <img src="img/client-pullman.webp" alt="Pullman Hotels" width="360" height="59" loading="lazy">
-            <img src="img/client-axel-education.webp" alt="Axel Education" width="243" height="150" loading="lazy">
-            <img src="img/client-ritz-carlton.webp" alt="The Ritz-Carlton" width="360" height="141" loading="lazy">
-            <img src="img/client-pokemon-go.webp" alt="Pokémon GO" width="234" height="150" loading="lazy">
-            <img src="img/client-global-sevilla-school.webp" alt="Global Sevilla School" width="360" height="62" loading="lazy">
-            <img src="img/client-hp.webp" alt="HP" width="150" height="150" loading="lazy">
-        </div>
-    </section>
-
-    <!-- ===== FAQ ===== -->
-    <section id="faq" class="faq-section" aria-labelledby="faq-title">
-        <h2 class="impact-title section-title text-center" id="faq-title">Tanya Jawab Sewa Photobooth</h2>
-        <p class="text-center subtitle-text">Pertanyaan yang paling sering kami terima sebelum pemesanan.</p>
-        <div class="faq-list">
-            <details open>
-                <summary>Berapa harga sewa photobooth Jellypop di Jakarta?</summary>
-                <p>Harga 2026: paket <strong>POP</strong> mulai <strong>Rp2.200.000 untuk 2 jam</strong>, Rp2.500.000 untuk 3 jam, Rp3.000.000 untuk 4 jam, dan Rp5.600.000 untuk seharian (8 jam). Paket <strong>Magnetic</strong> mulai Rp3.100.000 dan <strong>Holographic</strong> mulai Rp3.900.000 untuk 2 jam.</p>
-            </details>
-            <details>
-                <summary>Apa maksud <i lang="en">unlimited print</i>?</summary>
-                <p>Selama durasi paket, jumlah sesi foto tidak dibatasi — tamu bebas berfoto berkali-kali dan setiap sesi langsung dicetak. Satu sesi maksimal sekitar 5 menit, dan tamu boleh mengulang foto sampai puas. Di paket Holographic, setiap sesi mendapat 1 cetakan holographic + 1 cetakan normal; di paket Magnetic, setiap sesi mendapat 1 <i lang="en">magnetic strip</i> + cetakan normal tanpa batas.</p>
-            </details>
-            <details>
-                <summary>Apa beda paket POP, Magnetic, dan Holographic?</summary>
-                <p><strong>POP</strong> adalah cetak foto normal tanpa batas. <strong>Magnetic</strong>: setiap sesi mendapat 1 <i lang="en">magnetic strip</i> ukuran 2R yang bisa ditempel di kulkas, ditambah cetakan normal tanpa batas. <strong>Holographic</strong>: setiap sesi mendapat 1 kartu foto holographic / <i lang="en">lenticular</i> yang berkilau, ditambah 1 cetakan normal. Paket Magnetic dan Holographic sudah termasuk 1 set lampu foto.</p>
-            </details>
-            <details>
-                <summary>Apakah tamu mendapat versi digital (<i lang="en">softcopy</i>) foto?</summary>
-                <p>Ya. Tamu bisa memindai <i lang="en">QR code</i> di <i lang="en">booth</i> untuk mengambil foto dan GIF digital, dan seluruh file acara kami kirim lewat tautan drive setelah acara.</p>
-            </details>
-            <details>
-                <summary>Bisa membuat desain <i lang="en">frame</i> foto sendiri?</summary>
-                <p>Bisa. Paket 2 jam (dan POP 3 jam) sudah termasuk 1 <i lang="en">custom frame</i>, paket lainnya termasuk 3 <i lang="en">custom frame</i>. Butuh lebih? Tambahan <i lang="en">frame</i> Rp100.000 per desain.</p>
-            </details>
-            <details>
-                <summary>Bagaimana kalau acara lebih lama dari durasi paket?</summary>
-                <p>Bisa tambah jam aktif: Rp800.000/jam untuk POP, Rp1.500.000/jam untuk Magnetic, dan Rp1.900.000/jam untuk Holographic. Kalau <i lang="en">booth</i> hanya perlu siaga (misalnya menunggu sesi acara dimulai), biayanya Rp150.000/jam.</p>
-            </details>
-            <details>
-                <summary>Jellypop melayani area mana saja?</summary>
-                <p>Jakarta dan seluruh Jabodetabek — Tangerang, BSD &amp; Tangerang Selatan, Bekasi, Depok, dan Bogor. Saat ini kami belum melayani acara di luar Jabodetabek.</p>
-            </details>
-            <details>
-                <summary>Bagaimana cara memesan?</summary>
-                <p>Chat WhatsApp <a href="https://wa.me/6285121306628" target="_blank" rel="noopener" data-package="faq">+62 851-2130-6628</a> dengan tanggal acara, lokasi, durasi, dan paket yang diinginkan. Kami cek ketersediaan tanggal dan bantu mendesain <i lang="en">frame</i>-nya.</p>
-            </details>
-        </div>
-    </section>
-
-    <!-- ===== AREA + AJAKAN ===== -->
-    <section class="area-section" aria-labelledby="area-title">
-        <h2 class="impact-title" id="area-title">Siap Meriahkan Acaramu</h2>
-        <p>Jellypop melayani sewa photobooth di Jakarta dan seluruh Jabodetabek. <i lang="en">Booth</i> kami terbatas per tanggal, jadi amankan tanggalmu lebih awal.</p>
-        <ul class="area-tags">
-            <li>Jakarta</li><li>Tangerang</li><li>BSD &amp; Tangsel</li><li>Bekasi</li><li>Depok</li><li>Bogor</li>
+    <section class="facts" aria-label="Ringkasan">
+        <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><span>Mulai Rp2,2 juta / 2 jam</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><span>Sesi foto tanpa batas</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><span>Jakarta &amp; Jabodetabek</span></li>
         </ul>
-        <a href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20mau%20pesan%20photobooth.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0AJenis%20acara%3A%20" class="hero-btn solid roboto-bold" target="_blank" rel="noopener" data-package="final-cta">Pesan Sekarang</a>
+    </section>
+
+    <!-- HARGA -->
+    <section class="band" id="harga" aria-labelledby="harga-t">
+        <div class="wrap">
+            <div class="center">
+                <h2 class="title" id="harga-t">Harga Sewa Photobooth 2026</h2>
+                <p class="lead">Semua paket sudah termasuk kru, GIF + <i lang="en">QR code</i>, dan file digital.</p>
+            </div>
+
+            <div class="tabs" role="tablist" aria-label="Pilih paket">
+                <button role="tab" id="t-pop" aria-controls="p-pop" aria-selected="true">POP</button>
+                <button role="tab" id="t-holo" aria-controls="p-holo" aria-selected="false" tabindex="-1">Holographic</button>
+                <button role="tab" id="t-mag" aria-controls="p-mag" aria-selected="false" tabindex="-1">Magnetic</button>
+            </div>
+
+            <div class="plans">
+                <article class="plan" role="tabpanel" id="p-pop" aria-labelledby="t-pop">
+                    <div class="plan-head">
+                        <img src="img/paket-pop-unlimited-print.webp" alt="Photo strip paket POP" width="92" height="70" loading="lazy">
+                        <div><h3>POP</h3><p>Cetak foto normal tanpa batas</p></div>
+                    </div>
+                    <ul class="rows">
+                        <li><span class="dur">2 jam<small>1 <i lang="en">custom frame</i></small></span><span class="price"><del>Rp2.500.000</del>Rp2.200.000</span></li>
+                        <li><span class="dur">3 jam<small>1 <i lang="en">custom frame</i></small></span><span class="price"><del>Rp2.800.000</del>Rp2.500.000</span></li>
+                        <li><span class="dur">4 jam<small>3 <i lang="en">custom frame</i></small></span><span class="price"><del>Rp3.400.000</del>Rp3.000.000</span></li>
+                        <li><span class="dur">Seharian, 8 jam<small>3 <i lang="en">custom frame</i> + lampu foto</small></span><span class="price"><del>Rp5.900.000</del>Rp5.600.000</span></li>
+                    </ul>
+                    <p class="extra"><strong>Tambah jam:</strong> Rp800.000 / jam</p>
+                    <a class="btn btn-red" href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20tertarik%20paket%20POP.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0ADurasi%3A%20" target="_blank" rel="noopener" data-package="POP">Pesan POP</a>
+                </article>
+
+                <article class="plan pick" role="tabpanel" id="p-holo" aria-labelledby="t-holo" hidden>
+                    <span class="tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.5l1.3-6.6L2.5 9.3l6.6-.8z"/></svg>Pilihan premium</span>
+                    <div class="plan-head">
+                        <img src="img/paket-holographic-print.webp" alt="Kartu foto holographic Jellypop" width="92" height="70" loading="lazy">
+                        <div><h3>Holographic</h3><p>Per sesi: 1 kartu holographic + 1 cetak normal</p></div>
+                    </div>
+                    <ul class="rows">
+                        <li><span class="dur">2 jam<small>1 <i lang="en">custom frame</i></small></span><span class="price"><del>Rp5.500.000</del>Rp3.900.000</span></li>
+                        <li><span class="dur">3 jam<small>3 <i lang="en">custom frame</i></small></span><span class="price"><del>Rp6.600.000</del>Rp4.700.000</span></li>
+                        <li><span class="dur">4 jam<small>3 <i lang="en">custom frame</i></small></span><span class="price"><del>Rp7.650.000</del>Rp5.500.000</span></li>
+                    </ul>
+                    <ul class="chips"><li>Sesi tanpa batas</li><li>Lampu foto</li><li>Efek <i lang="en">lenticular</i></li></ul>
+                    <p class="extra"><strong>Tambah jam:</strong> Rp1.900.000 / jam</p>
+                    <a class="btn btn-red" href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20tertarik%20paket%20HOLOGRAPHIC.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0ADurasi%3A%20" target="_blank" rel="noopener" data-package="HOLOGRAPHIC">Pesan Holographic</a>
+                </article>
+
+                <article class="plan" role="tabpanel" id="p-mag" aria-labelledby="t-mag" hidden>
+                    <div class="plan-head">
+                        <img src="img/paket-magnetic-print.webp" alt="Cetakan foto magnetic menempel di kulkas" width="92" height="70" loading="lazy">
+                        <div><h3>Magnetic</h3><p>Per sesi: 1 <i lang="en">magnetic strip</i> 2R + cetak normal tanpa batas</p></div>
+                    </div>
+                    <ul class="rows">
+                        <li><span class="dur">2 jam<small>1 <i lang="en">custom frame</i></small></span><span class="price"><del>Rp3.700.000</del>Rp3.100.000</span></li>
+                        <li><span class="dur">3 jam<small>3 <i lang="en">custom frame</i></small></span><span class="price"><del>Rp4.400.000</del>Rp3.500.000</span></li>
+                        <li><span class="dur">4 jam<small>3 <i lang="en">custom frame</i></small></span><span class="price"><del>Rp5.000.000</del>Rp4.000.000</span></li>
+                    </ul>
+                    <ul class="chips"><li>Sesi tanpa batas</li><li>Lampu foto</li><li>Bisa ditempel di kulkas</li></ul>
+                    <p class="extra"><strong>Tambah jam:</strong> Rp1.500.000 / jam</p>
+                    <a class="btn btn-red" href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20tertarik%20paket%20MAGNETIC.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0ADurasi%3A%20" target="_blank" rel="noopener" data-package="MAGNETIC">Pesan Magnetic</a>
+                </article>
+            </div>
+
+            <details class="addons">
+                <summary>Biaya tambahan</summary>
+                <table><tbody>
+                    <tr><td>Waktu siaga (<i lang="en">booth</i> terpasang, belum beroperasi)</td><td>Rp150.000 / jam</td></tr>
+                    <tr><td>Lampu foto untuk POP 2–4 jam</td><td>Rp300.000</td></tr>
+                    <tr><td>Tambahan 1 <i lang="en">custom frame</i></td><td>Rp100.000</td></tr>
+                    <tr><td>Latar kain polos hitam / putih</td><td>Rp150.000</td></tr>
+                </tbody></table>
+            </details>
+            <p class="note">Harga berlaku 2026. Ketersediaan tanggal dikonfirmasi lewat WhatsApp.</p>
+        </div>
+    </section>
+
+    <!-- BOOTH + KENAPA -->
+    <section class="band why" aria-labelledby="why-t">
+        <div class="wrap why-grid">
+            <div class="booth-wrap">
+                <div class="booth" id="booth" tabindex="0" aria-label="Dua unit booth Jellypop, geser untuk melihat">
+                    <img src="img/booth-jellypop-tampak-depan.webp" alt="Unit booth Jellypop 1, putih dengan aksen merah" width="562" height="1000" loading="lazy">
+                    <img src="img/booth-jellypop-tampak-samping.webp" alt="Unit booth Jellypop 2, putih dengan aksen merah" width="562" height="1000" loading="lazy">
+                </div>
+                <button type="button" class="booth-nav prev" data-dir="-1" aria-label="Unit sebelumnya">&#8249;</button>
+                <button type="button" class="booth-nav next" data-dir="1" aria-label="Unit berikutnya">&#8250;</button>
+                <div class="booth-dots" role="group" aria-label="Pilih unit booth">
+                    <button type="button" class="on" aria-label="Unit 1" aria-current="true"></button>
+                    <button type="button" aria-label="Unit 2"></button>
+                </div>
+            </div>
+            <div>
+                <h2 class="title" id="why-t">Kenapa Jellypop?</h2>
+                <ul class="checks">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><span>Kamera, lampu &amp; latar kami bawa dan pasang</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><span>Kru ramah yang membantu tamu</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><span>Sesi foto tanpa batas, bebas foto ulang</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><span><i lang="en">Frame</i> sesuai tema acaramu</span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><span>Cetak instan + GIF lewat <i lang="en">QR code</i></span></li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 3 3 5-6"/></svg><span>Properti foto yang seru</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACARA -->
+    <section class="band center" aria-labelledby="acara-t">
+        <div class="wrap">
+            <h2 class="title" id="acara-t">Cocok untuk Acara Apa?</h2>
+            <ul class="events">
+                <li>Pernikahan</li><li>Lamaran</li><li>Ulang tahun &amp; Sweet 17</li><li>Acara kantor</li><li>Aktivasi brand</li><li>Sekolah &amp; kampus</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CARA PESAN -->
+    <section class="band how center" id="cara" aria-labelledby="cara-t">
+        <div class="wrap">
+            <h2 class="title" id="cara-t">Cara Pesan</h2>
+            <ol class="strip">
+                <li><span class="n">1</span><h3>Chat &amp; cek tanggal</h3><p>Kirim tanggal, lokasi, dan durasi.</p></li>
+                <li><span class="n">2</span><h3>Pilih paket &amp; <i lang="en">frame</i></h3><p>Kami bantu desain sesuai tema.</p></li>
+                <li><span class="n">3</span><h3>Hari H, tinggal bergaya</h3><p>Kru kami yang urus semuanya.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="band" aria-labelledby="testi-t">
+        <div class="wrap">
+            <h2 class="title center" id="testi-t">Kata Mereka</h2>
+            <div class="quotes" id="quotes">
+                <figure class="quote">
+                    <img src="img/testimoni-wedding-syeren-rayhan.webp" alt="Pengantin Syeren dan Rayhan di photobooth Jellypop" width="800" height="450" loading="lazy">
+                    <figcaption>
+                        <blockquote>Mas broo dan Tim Jellypop, menurut aku kalian bestt parah!!! Jellypop will always be one of my best findingss!!!!! Makasi buat mengiyakan semua revisiku dan menghasilkan photobooth terbaikk!! Keren buangett</blockquote>
+                        <span class="who">Syeren &amp; Rayhan · Pernikahan</span>
+                    </figcaption>
+                </figure>
+                <figure class="quote">
+                    <img src="img/testimoni-wedding-fathun-haikel.webp" alt="Pengantin dan keluarga di photobooth Jellypop" width="800" height="533" loading="lazy">
+                    <figcaption>
+                        <blockquote>Pelayanan super friendly dan tim yang sangat membantu membuat pengalaman kerja sama jadi luar biasa menyenangkan. Terima kasih banyak!</blockquote>
+                        <span class="who">Fathun &amp; Haikel · Pernikahan</span>
+                    </figcaption>
+                </figure>
+                <figure class="quote">
+                    <img src="img/testimoni-corporate-axel-education.webp" alt="Tim Axel Education di photobooth Jellypop" width="800" height="533" loading="lazy">
+                    <figcaption>
+                        <blockquote>Pelayanan yang ramah, pilihan aksesori yang beragam, serta hasil foto yang berkualitas menjadikan JellyPop sebagai rekomendasi vendor photo booth terpercaya di wilayah Jabodetabek.</blockquote>
+                        <span class="who">Allya · Axel Education</span>
+                    </figcaption>
+                </figure>
+            </div>
+            <div class="scroll-btns">
+                <button type="button" data-dir="-1" aria-label="Testimoni sebelumnya">&#8249;</button>
+                <button type="button" data-dir="1" aria-label="Testimoni berikutnya">&#8250;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- KLIEN -->
+    <section class="band clients center" aria-labelledby="klien-t">
+        <div class="wrap">
+            <h2 class="title" id="klien-t">Klien Kami</h2>
+            <div class="logos">
+                <img src="img/client-mutual-major.webp" alt="Mutual Major" width="301" height="150" loading="lazy">
+                <img src="img/client-the-trans-luxury-hotel.webp" alt="The Trans Luxury Hotel" width="198" height="150" loading="lazy">
+                <img src="img/client-adira-finance.webp" alt="Adira Finance" width="360" height="82" loading="lazy">
+                <img src="img/client-doku.webp" alt="DOKU" width="151" height="150" loading="lazy">
+                <img src="img/client-arthindo-group.webp" alt="Arthindo Group" width="255" height="150" loading="lazy">
+                <img src="img/client-pullman.webp" alt="Pullman Hotels" width="360" height="59" loading="lazy">
+                <img src="img/client-axel-education.webp" alt="Axel Education" width="243" height="150" loading="lazy">
+                <img src="img/client-ritz-carlton.webp" alt="The Ritz-Carlton" width="360" height="141" loading="lazy">
+                <img src="img/client-pokemon-go.webp" alt="Pokémon GO" width="234" height="150" loading="lazy">
+                <img src="img/client-global-sevilla-school.webp" alt="Global Sevilla School" width="360" height="62" loading="lazy">
+                <img src="img/client-hp.webp" alt="HP" width="150" height="150" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="band" id="faq" aria-labelledby="faq-t">
+        <div class="wrap">
+            <h2 class="title center" id="faq-t">Tanya Jawab</h2>
+            <div class="faq">
+                <details>
+                    <summary>Berapa harga sewa photobooth Jellypop di Jakarta?</summary>
+                    <p>Harga 2026: paket POP mulai Rp2.200.000 untuk 2 jam, Rp2.500.000 untuk 3 jam, Rp3.000.000 untuk 4 jam, dan Rp5.600.000 untuk seharian (8 jam). Magnetic mulai Rp3.100.000 dan Holographic mulai Rp3.900.000 untuk 2 jam.</p>
+                </details>
+                <details>
+                    <summary>Apa maksud <i lang="en">unlimited print</i>?</summary>
+                    <p>Selama durasi paket, jumlah sesi foto tidak dibatasi dan setiap sesi langsung dicetak. Satu sesi maksimal sekitar 5 menit, boleh foto ulang. Holographic: per sesi 1 cetakan holographic + 1 cetakan normal. Magnetic: per sesi 1 <i lang="en">magnetic strip</i> + cetakan normal tanpa batas.</p>
+                </details>
+                <details>
+                    <summary>Apa beda POP, Magnetic, dan Holographic?</summary>
+                    <p>POP: cetak foto normal tanpa batas. Magnetic: per sesi ada 1 <i lang="en">magnetic strip</i> ukuran 2R yang bisa ditempel di kulkas, plus cetakan normal tanpa batas. Holographic: per sesi ada 1 kartu foto holographic / <i lang="en">lenticular</i> plus 1 cetakan normal. Magnetic dan Holographic sudah termasuk lampu foto.</p>
+                </details>
+                <details>
+                    <summary>Apakah tamu dapat file digitalnya?</summary>
+                    <p>Ya. Tamu memindai <i lang="en">QR code</i> di <i lang="en">booth</i> untuk mengambil foto dan GIF, dan semua file acara kami kirim lewat tautan drive setelah acara.</p>
+                </details>
+                <details>
+                    <summary>Bisa desain <i lang="en">frame</i> sendiri?</summary>
+                    <p>Bisa. Paket 2 jam (dan POP 3 jam) termasuk 1 <i lang="en">custom frame</i>, paket lain termasuk 3. Tambahan <i lang="en">frame</i> Rp100.000 per desain.</p>
+                </details>
+                <details>
+                    <summary>Kalau acara lebih lama dari paket?</summary>
+                    <p>Tambah jam aktif: Rp800.000/jam (POP), Rp1.500.000/jam (Magnetic), Rp1.900.000/jam (Holographic). Kalau <i lang="en">booth</i> hanya perlu siaga, Rp150.000/jam.</p>
+                </details>
+                <details>
+                    <summary>Area mana saja yang dilayani?</summary>
+                    <p>Jakarta dan seluruh Jabodetabek: Tangerang, BSD &amp; Tangerang Selatan, Bekasi, Depok, dan Bogor. Saat ini kami belum melayani acara di luar Jabodetabek.</p>
+                </details>
+                <details>
+                    <summary>Bagaimana cara memesan?</summary>
+                    <p>Chat WhatsApp <a href="https://wa.me/6285121306628" target="_blank" rel="noopener" data-package="faq">+62 851-2130-6628</a> dengan tanggal, lokasi, durasi, dan paket pilihanmu.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="band cta" aria-labelledby="cta-t">
+        <div class="wrap">
+            <h2 class="title" id="cta-t">Amankan Tanggalmu</h2>
+            <p><i lang="en">Booth</i> terbatas per tanggal. Melayani Jakarta, Tangerang, BSD, Bekasi, Depok, dan Bogor.</p>
+            <a class="btn btn-wa" href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20mau%20pesan%20photobooth.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0AJenis%20acara%3A%20" target="_blank" rel="noopener" data-package="final-cta"><img src="img/icon-whatsapp.webp" alt="" width="22" height="22">Chat via WhatsApp</a>
+        </div>
     </section>
 
     </main>
 
-    <footer id="kontak">
-        <div class="footer-brand">
-            <img src="img/logo-jellypop-footer.webp" alt="Jellypop Photobooth" class="footer-logo-img" width="213" height="70" loading="lazy">
-            <p><strong>Jellypop Photobooth</strong> — sewa photobooth <i lang="en">unlimited print</i> di Jakarta &amp; Jabodetabek. Bagian dari <a href="https://jelly-eo.com/">Jelly Entertainment</a>, penyelenggara dan produksi acara.</p>
+    <footer>
+        <img class="flogo" src="img/logo-jellypop-footer.webp" alt="Jellypop Photobooth" width="134" height="44" loading="lazy">
+        <div class="contact">
+            <a href="https://wa.me/6285121306628" target="_blank" rel="noopener" data-package="footer"><img src="img/icon-whatsapp.webp" alt="" width="26" height="26" loading="lazy">+62 851-2130-6628</a>
+            <a href="https://www.instagram.com/jellypop.ig" target="_blank" rel="noopener"><img src="img/icon-instagram.webp" alt="" width="26" height="26" loading="lazy">@jellypop.ig</a>
+            <a href="https://www.tiktok.com/@jellypop.tiktok" target="_blank" rel="noopener"><img src="img/icon-tiktok.webp" alt="" width="26" height="26" loading="lazy">@jellypop.tiktok</a>
+            <a href="mailto:salesmarketing@jelly-eo.com">salesmarketing@jelly-eo.com</a>
         </div>
-        <div class="footer-contact roboto-bold">
-            <a href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20mau%20tanya%20ketersediaan%20photobooth.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0AJenis%20acara%3A%20" target="_blank" rel="noopener" class="contact-item" data-package="footer">
-                <img src="img/icon-whatsapp.webp" alt="" class="contact-icon" width="35" height="35" loading="lazy">
-                <span>WhatsApp: +62 851-2130-6628</span>
-            </a>
-            <a href="mailto:salesmarketing@jelly-eo.com" class="contact-item">
-                <span class="contact-icon" aria-hidden="true" style="display:flex;align-items:center;justify-content:center;background:var(--primary-red);color:#fff;font-size:1.1rem;">@</span>
-                <span>salesmarketing@jelly-eo.com</span>
-            </a>
-            <a href="https://www.instagram.com/jellypop.ig" target="_blank" rel="noopener" class="contact-item">
-                <img src="img/icon-instagram.webp" alt="" class="contact-icon" width="35" height="35" loading="lazy">
-                <span>@jellypop.ig</span>
-            </a>
-            <a href="https://www.tiktok.com/@jellypop.tiktok" target="_blank" rel="noopener" class="contact-item">
-                <img src="img/icon-tiktok.webp" alt="" class="contact-icon" width="35" height="35" loading="lazy">
-                <span>@jellypop.tiktok</span>
-            </a>
-        </div>
-        <p class="copyright">© 2026 Jellypop. Hak cipta dilindungi.</p>
+        <small>© 2026 Jellypop · bagian dari <a href="https://jelly-eo.com/">Jelly Entertainment</a></small>
     </footer>
 
-    <a href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20mau%20tanya%20ketersediaan%20photobooth.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0AJenis%20acara%3A%20" class="wa-float" target="_blank" rel="noopener" data-package="floating" aria-label="Chat Jellypop lewat WhatsApp">
-        <img src="img/icon-whatsapp.webp" alt="" width="32" height="32">
-        <span>Chat Kami</span>
-    </a>
+    <a class="wa-float" href="https://wa.me/6285121306628?text=Halo%20Jellypop%21%20Saya%20mau%20tanya%20ketersediaan%20photobooth.%0ATanggal%20acara%3A%20%0ALokasi%3A%20%0AJenis%20acara%3A%20" target="_blank" rel="noopener" data-package="floating" aria-label="Chat Jellypop lewat WhatsApp"><img src="img/icon-whatsapp.webp" alt="" width="30" height="30"></a>
 
     <script src="main.js" defer></script>
 </body>
