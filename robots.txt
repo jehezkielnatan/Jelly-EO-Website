@@ -1,0 +1,19 @@
+# jelly-eo.com — open to search engines and AI assistants
+User-agent: *
+Allow: /
+
+# AI search / assistant crawlers (explicitly welcome so we can be cited)
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://jelly-eo.com/sitemap.xml
