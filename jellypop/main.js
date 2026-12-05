@@ -74,7 +74,29 @@ document.addEventListener('DOMContentLoaded', function () {
         paint();
     }
 
-    // 5. Count every WhatsApp click as a lead in Google Analytics (GA4: generate_lead)
+    // 5. Video testimonials in a pop-up player
+    var modal = document.getElementById('vid-modal');
+    if (modal && typeof modal.showModal === 'function') {
+        var vid = modal.querySelector('video');
+        document.querySelectorAll('.play').forEach(function (b) {
+            b.addEventListener('click', function () {
+                vid.poster = b.dataset.poster || '';
+                vid.src = b.dataset.video;
+                modal.showModal();
+                var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {});
+                if (typeof gtag === 'function') gtag('event', 'video_play', { video: b.dataset.video });
+            });
+        });
+        modal.querySelector('.vid-close').addEventListener('click', function () { modal.close(); });
+        modal.addEventListener('click', function (e) { if (e.target === modal) modal.close(); });
+        modal.addEventListener('close', function () { vid.pause(); vid.removeAttribute('src'); vid.load(); });
+    } else {
+        document.querySelectorAll('.play').forEach(function (b) {
+            b.addEventListener('click', function () { window.location.href = b.dataset.video; });
+        });
+    }
+
+    // 6. Count every WhatsApp click as a lead in Google Analytics (GA4: generate_lead)
     document.querySelectorAll('a[href*="wa.me"]').forEach(function (link) {
         link.addEventListener('click', function () {
             if (typeof gtag === 'function') {
