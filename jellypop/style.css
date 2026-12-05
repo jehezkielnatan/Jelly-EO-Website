@@ -255,3 +255,21 @@ footer small a { color: var(--red); }
     html { scroll-behavior: auto; }
     .slide { transition: none; }
 }
+
+/* ---------- wedding page ---------- */
+.hw { background-image: url('img/hero-wedding.webp'); background-position: center 35%; }
+@media (max-width: 720px) { .hw { background-image: url('img/hero-wedding-m.webp'); } }
+.crumbs { font-size: 0.85rem; color: var(--muted); padding: 12px max(5vw, 18px) 0; max-width: 1240px; margin: 0 auto; }
+.crumbs a { color: var(--red); text-decoration: none; }
+.mini-plans { display: grid; gap: 16px; margin-top: 26px; }
+.mini { border: 1.5px solid var(--line); border-radius: 14px; padding: 20px; display: grid; grid-template-columns: 84px 1fr; gap: 6px 16px; align-items: center; text-decoration: none; color: inherit; transition: border-color 0.2s; }
+.mini:hover { border-color: var(--red); }
+.mini img { grid-row: span 3; width: 84px; height: 64px; object-fit: cover; border-radius: 10px; }
+.mini h3 { margin: 0; font-family: var(--title); font-weight: 400; font-size: 1.6rem; text-transform: uppercase; line-height: 1; }
+.mini p { margin: 0; color: var(--muted); font-size: 0.93rem; line-height: 1.4; }
+.mini .from { font-weight: 700; color: var(--ink); }
+.more { text-align: center; margin-top: 18px; }
+.more a { color: var(--red); font-weight: 700; }
+.events a { color: inherit; text-decoration: none; }
+.events a::after { content: ' \203A'; }
+@media (min-width: 900px) { .mini-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); } .mini { grid-template-columns: 1fr; text-align: left; } .mini img { grid-row: auto; width: 100%; height: 150px; } }
