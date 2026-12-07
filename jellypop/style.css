@@ -286,3 +286,21 @@ footer small a { color: var(--red); }
 .vid-bar { display: flex; justify-content: flex-end; margin-bottom: 8px; }
 .vid-close { width: 44px; height: 44px; border-radius: 50%; border: 0; background: #fff; color: var(--ink); font-size: 1.6rem; line-height: 1; cursor: pointer; }
 .vid-modal video { display: block; width: 100%; max-height: 80vh; border-radius: 12px; background: #000; }
+
+/* ---------- corporate page ---------- */
+.hc { background-image: url('img/hero-corporate.webp'); background-position: center 30%; }
+@media (max-width: 720px) { .hc { background-image: url('img/hero-corporate-m.webp'); } }
+.prints-band { background: var(--ink); color: #fff; }
+.prints-band .title { color: #fff; }
+.prints-band .lead { color: rgba(255,255,255,0.78); }
+.prints {
+    display: flex; gap: 22px; margin: 30px 0 0; padding: 4px 2px 14px; list-style: none;
+    overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; align-items: flex-end;
+}
+.prints figure { margin: 0; flex: none; scroll-snap-align: center; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.prints img { height: 420px; width: auto; border-radius: 6px; box-shadow: 0 16px 36px rgba(0,0,0,0.45); }
+.prints figure:nth-child(odd) img { transform: rotate(-1.5deg); }
+.prints figure:nth-child(even) img { transform: rotate(1.5deg); }
+.prints figcaption { text-align: center; font-size: 0.92rem; line-height: 1.4; color: rgba(255,255,255,0.85); max-width: 260px; }
+.prints figcaption strong { display: block; color: #fff; }
+@media (min-width: 900px) { .prints { justify-content: center; overflow: visible; } .prints img { height: 520px; } }

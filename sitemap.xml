@@ -25,6 +25,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://jelly-eo.com/jellypop/en/wedding/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jelly-eo.com/jellypop/wedding/"/>
   </url>
+  <url>
+    <loc>https://jelly-eo.com/jellypop/corporate/</loc><lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://jelly-eo.com/jellypop/corporate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jelly-eo.com/jellypop/en/corporate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jelly-eo.com/jellypop/corporate/"/>
+  </url>
+  <url>
+    <loc>https://jelly-eo.com/jellypop/en/corporate/</loc><lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://jelly-eo.com/jellypop/corporate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jelly-eo.com/jellypop/en/corporate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jelly-eo.com/jellypop/corporate/"/>
+  </url>
   <url><loc>https://jelly-eo.com/AALF.html</loc></url>
   <url><loc>https://jelly-eo.com/pokemon-max.html</loc></url>
   <url><loc>https://jelly-eo.com/mutual-major-golf.html</loc></url>
