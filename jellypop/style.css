@@ -240,7 +240,7 @@ footer small a { color: var(--red); }
     .plans { padding-top: 22px; }
     .booth img { height: 440px; }
     .checks { grid-template-columns: 1fr 1fr; }
-    .logos { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .logos { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
     .top nav .links { display: none; }
